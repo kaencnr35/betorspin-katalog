@@ -1779,9 +1779,9 @@ function renderLayerEditor() {
 
   host.innerHTML = `
     <div class="field" style="margin-top:4px">
-      <label style="display:flex;justify-content:space-between">
+      <label style="display:flex;justify-content:space-between;align-items:center">
         <span>Yazı Kalıbı (<code>{no}</code> otomatik değişir)</span>
-        <a href="javascript:void(0)" id="lnkInsertNo" style="color:var(--o1);text-decoration:none;font-weight:600">＋ {no} Ekle</a>
+        <button type="button" class="mini" id="lnkInsertNo" style="font-size:11px;padding:1px 8px;color:var(--o1)">＋ {no} Ekle</button>
       </label>
       <input type="text" id="leTpl" value="${esc(l.tpl)}" placeholder="ör. {no}Baywin.com veya {no}" style="width:100%;font-weight:600">
     </div>
